@@ -2,7 +2,7 @@
 
 Shows how many lectures you can miss, or must attend, to stay at 75% overall attendance. Made by Parth.
 
-**Status: experimental.** The banner has not yet been confirmed to work on a phone. This is not an official college or Juno app.
+**Status:** v3 works on the developer's phone. Other phones have not been tested. This is not an official college or Juno app.
 
 ## Download
 Open [JunoHelper-v3.apk](JunoHelper-v3.apk) and tap the download button.
